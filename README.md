@@ -74,4 +74,4 @@ On startup, the bot connects to Discord, opens (or creates) the local `bot.db` S
 
 ## Author
 
-- [@Fayzeen](https://github.com/Fayzeen) on GitHub / `thefayz` on Discord
+- [@Fayzeen](https://github.com/Fayzeen) on GitHub / `fayzeen` on Discord
